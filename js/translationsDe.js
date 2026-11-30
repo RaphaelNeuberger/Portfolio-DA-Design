@@ -114,7 +114,7 @@ window.translations.de = {
     "work.kanmind.meta": "Backend-Projekt · Kanban-API",
     "work.kanmind.desc":
       "REST-API für eine Kanban-App: Boards mit Mitgliedern, Tasks mit Status, Priorität, Bearbeiter und Reviewer sowie Kommentare.",
-    "work.aria.quizly": "Quizly: GitHub-Repository",
+    "work.aria.quizly": "Quizly: Live-Demo",
     "work.aria.videoflix": "Videoflix: Live-Demo",
     "work.quizly.meta": "Backend-Projekt · KI-Quizgenerator",
     "work.quizly.desc": "REST-API, die aus jedem YouTube-Video ein Multiple-Choice-Quiz macht: yt-dlp lädt die Tonspur, Whisper transkribiert sie und Gemini erstellt zehn Fragen.",
